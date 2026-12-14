@@ -6,6 +6,7 @@ services:
   broker:
     image: ${KAFKA_IMAGE}
     container_name: broker
+    restart: always
 
     environment:
       KAFKA_NODE_ID: 1
